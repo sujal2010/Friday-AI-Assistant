@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATS Result</title>
+</head>
+
+<body>
+
+    <h1>🎉 Resume Analysis Successful!</h1>
+
+    <h2>ATS Score: {{ score }}%</h2>
+
+    <h2>Matching Keywords</h2>
+
+    {% for keyword in found_keywords %}
+        <p>✅ {{ keyword }}</p>
+    {% endfor %}
+
+    <h2>Missing Keywords</h2>
+
+    {% for keyword in missing_keywords %}
+        <p>❌ {{ keyword }}</p>
+    {% endfor %}
+
+    <br>
+
+    <a href="/">Analyze Another Resume</a>
+
+</body>
+</html>
